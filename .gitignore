@@ -73,3 +73,25 @@ docs/*.md
 
 # Bỏ qua toàn bộ thư mục .gemini và các nội dung bên trong nó
 .gemini/
+
+# Local build/lint output files
+build_output.txt
+lint_output.txt
+ts_errors.txt
+ts_errors2.txt
+
+# Temporary/personal scripts
+fix_page.py
+test-page-flow.js
+test-validation.js
+
+# Stale/leftover source files
+old_page.tsx
+
+# AI agent config files (personal)
+gemini.md
+CLAUDE.md
+.cursorrules
+
+# Large binary video assets
+public/video/*.mp4
